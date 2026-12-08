@@ -2086,7 +2086,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .brand-natraj { color: #D53D35; letter-spacing: 2px; }
 .brand-faber { color: #292929; font-family: Georgia, serif; font-weight: 600; }
 .brand-3m { color: #E02B2F; font-size: 37px; font-weight: 900; }
-.brand-korex { color: #315F9C; letter-spacing: 2px; }
 .brand-hauser { color: #D43B36; letter-spacing: 1px; }
 .brand-casio { color: #174A86; font-family: Arial, Helvetica, sans-serif; font-weight: 900; letter-spacing: 2px; font-style: italic; }
 .brand-staedtler { color: #D52B2B; font-family: Arial, Helvetica, sans-serif; font-weight: 900; letter-spacing: -1.2px; font-size: clamp(15px, 1.7vw, 23px); line-height: 1; }
@@ -2165,4 +2164,72 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     justify-self: start;
     margin: 0 0 0 3px;
   }
+}
+
+/* ADDITIONAL BRAND WORDMARKS */
+
+.brand-kores {
+  color: #315F9C;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.brand-solo {
+  color: #174B83;
+  font-family: Arial Black, Arial, sans-serif;
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+
+.brand-spectra {
+  color: #D73531;
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.brand-citizen {
+  color: #174A86;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.brand-parker {
+  color: #202020;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.brand-pierre-cardin {
+  color: #292929;
+  font-family: "Times New Roman", Georgia, serif;
+  font-weight: 700;
+  font-size: clamp(15px, 1.6vw, 22px);
+  letter-spacing: 1px;
+}
+
+.brand-linc {
+  color: #D52B2B;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 900;
+  font-style: italic;
+  letter-spacing: 1px;
+}
+
+.brand-pidilite {
+  color: #D73531;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.brand-sdi {
+  color: #174A86;
+  font-family: Arial Black, Arial, sans-serif;
+  font-weight: 900;
+  letter-spacing: 2px;
 }
